@@ -98,7 +98,7 @@
       document.getElementById('login').style.display = 'none';
       chatArea.style.display = 'block';
 
-      const signalingServerUrl = `ws://116.120.110.227:3000?token=${inputToken}`;
+      const signalingServerUrl = `wss://116.120.110.227:3000?token=${inputToken}`;
       ws = new WebSocket(signalingServerUrl);
       setupWebSocket();
     };
@@ -238,3 +238,4 @@
   </script>
 </body>
 </html>
+
